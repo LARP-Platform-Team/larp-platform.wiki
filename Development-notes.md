@@ -16,7 +16,10 @@
 
 Статья насчет Томката: http://grails.asia/how-to-make-grails-use-an-external-properties-file-for-datasource-configuration
 
-Команда для накатывания миграции: grails -Dgrails.env=dbmigr -Dlarp.platform.config.location=/home/storage/my/dev/larp-platform/larp.platform.config.groovy dbm-update
+Команда для накатывания миграции: 
+```
+grails -Dgrails.env=dbmigr -Dlarp.platform.config.location=/home/storage/my/dev/larp-platform/larp.platform.config.groovy dbm-update
+```
 
 Плагин миграций: http://grails-plugins.github.io/grails-database-migration/docs/manual/guide/introduction.html
 
@@ -41,8 +44,6 @@
 
 
 ```
-#!
-
 <Connector ... URIEncoding="UTF-8" .../>
 ```
 
@@ -52,8 +53,6 @@
 Put [PostgreSQL Driver](https://jdbc.postgresql.org/) into  **<TOMCAT_HOME>/lib** folder.
 
 ```
-#!
-
 <Resource name="larpDataSourceDevelopment" type="javax.sql.DataSource" auth="Container"
               username="larp_development" password="larp_development" driverClassName="org.postgresql.Driver"
               url="jdbc:postgresql://localhost:5432/larp_development" validationQuery="select 1" />
