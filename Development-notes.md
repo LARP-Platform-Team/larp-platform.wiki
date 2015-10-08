@@ -1,5 +1,10 @@
 # Заметки разработчикам
 
+## Проблемы при развертывании
+Если использовать Grails 2.4.4 и последнюю версию Java - можно получить ошибку  org.springsource.loaded.jvm.JVM : Problems copying method. Incompatible JVM?
+Иснтрукции по исправлению:
+https://github.com/spring-projects/spring-loaded/issues/98
+
 ## "Глобальные" переменные
 
 В переменную params с помощью фильтра помещаются переменные game и character, содержащие экземпляры соотв. классов на основании алиасов из URL.
